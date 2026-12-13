@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://anticipate218.github.io/lightbound/"><b>▶ &nbsp; Enter the collection · 进入放映厅</b></a>
   &nbsp;　·　&nbsp; <a href="#framebook-edition--逐帧放映版"><b>Framebook PPTX · 逐帧放映版</b></a>
+  &nbsp;　·　&nbsp; <a href="#4k-film--完整影片"><b>4K Film · 完整影片</b></a>
   &nbsp;　·　&nbsp; <a href="#controls">Controls</a>
   &nbsp;　·　&nbsp; <a href="#local-screening">Run locally</a>
 </p>
@@ -49,6 +50,12 @@ All four shorts assembled into a single **1,287-slide** PowerPoint flipbook (**1
 
 - **Download:** [Lightbound-Framebook.pptx (`framebook-v1.0`)](https://github.com/anticipate218/lightbound/releases/download/framebook-v1.0/Lightbound-Framebook.pptx) · [Release page](https://github.com/anticipate218/lightbound/releases/tag/framebook-v1.0)
 - **How to view:** press <kbd>F5</kbd> for fullscreen slideshow. Click any of the four posters on slide 2 to jump to that short, or click the top-left `映 LIGHTBOUND` badge on any frame to return to the index. Use <kbd>←</kbd> <kbd>→</kbd> or the scroll wheel to step frame by frame. Each frame slide carries a 62 ms cut transition for continuous playback (actual auto-advance cadence varies by presentation viewer).
+
+## 4K Film · 完整影片
+
+All four shorts edited into a single **4K (3840 × 2160)**, **30 fps**, **82-second** film with music (~494 MB, H.264 / AAC).
+
+- **Download:** [Lightbound-4K.mp4 (`film-v1.0`)](https://github.com/anticipate218/lightbound/releases/download/film-v1.0/Lightbound-4K.mp4) · [Release page](https://github.com/anticipate218/lightbound/releases/tag/film-v1.0)
 
 ## Controls
 
