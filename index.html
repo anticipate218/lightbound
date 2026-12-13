@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="循光而行 · Lightbound — Four scroll-driven anime shorts. 从夏日花火到天台日出，滚动、拖动或播放四段旅程。">
+  <meta property="og:image" content="https://anticipate218.github.io/lightbound/docs/previews/cover.jpg">
+  <title>循光而行 · Lightbound</title>
+  <link id="tab-icon" rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23090d18'/%3E%3Cpath d='M20 1Q21 19 39 20Q21 21 20 39Q19 21 1 20Q19 19 20 1' fill='%23ffe1a4'/%3E%3C/svg%3E">
+  <script>
+    const id = new URLSearchParams(location.search).get('film');
+    const titles = {matsuri:'夏日祭・花火', snowtrain:'雪国列车', seaside:'海边小镇', neon:'赛博都市'};
+    if (Object.hasOwn(titles, id)) {
+      document.documentElement.dataset.film = id;
+      document.title = titles[id];
+    }
+  </script>
+  <link rel="stylesheet" href="gallery.css">
+  <script>
+    if (document.documentElement.dataset.film) {
+      const style = document.createElement('link');
+      style.rel = 'stylesheet';
+      style.href = 'cinema.css';
+      document.head.append(style);
+    }
+  </script>
+</head>
+<body class="intro">
+  <main class="collection">
+    <header>
+      <h1>循光而行<sup aria-hidden="true">映</sup></h1>
+      <div lang="en">Lightbound</div>
+    </header>
+    <nav aria-label="选择影片">
+      <a href="?film=matsuri">
+        <span>01</span><strong>夏日祭・花火</strong><small lang="en">Summer Festival</small>
+      </a>
+      <a href="?film=snowtrain">
+        <span>02</span><strong>雪国列车</strong><small lang="en">Snow Country Express</small>
+      </a>
+      <a href="?film=seaside">
+        <span>03</span><strong>海边小镇</strong><small lang="en">Seaside Town</small>
+      </a>
+      <a href="?film=neon">
+        <span>04</span><strong>赛博都市</strong><small lang="en">Neon City</small>
+      </a>
+    </nav>
+    <footer><span>四部短篇　·　共二十幕</span><a href="https://github.com/anticipate218/lightbound" lang="en">GitHub ↗</a></footer>
+    <noscript>请开启 JavaScript 以体验影片。</noscript>
+  </main>
+  <script type="module">
+    if (document.documentElement.dataset.film) {
+      try {
+        await import('./cinema.js');
+      } catch (error) {
+        console.error(error);
+        document.body.classList.remove('intro');
+        document.body.innerHTML = '<main style="padding:10vw;color:white">影片未能加载。 <a href="" style="color:inherit">重新载入</a> · <a href="./" style="color:inherit">返回合集</a></main>';
+      }
+    }
+  </script>
+</body>
+</html>

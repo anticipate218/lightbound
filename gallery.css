@@ -1,0 +1,89 @@
+@font-face { font-family: Brush; src: url('type/ma/brush.ttf'); font-display: swap }
+html[data-film] .collection { display: none }
+html:not([data-film]) { background: #090d18; color: #fff9ed; color-scheme: dark }
+body { margin: 0 }
+.collection {
+  --gold: #f7d899;
+  --ease: cubic-bezier(.2,.7,.16,1);
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 0 4.5vw;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: radial-gradient(ellipse at 40% 14%, #28304888, transparent 62%), #090d18;
+  font-family: Georgia, 'Songti SC', SimSun, serif;
+}
+.collection header { text-align: center; padding: 4.5svh 0 4svh }
+.collection h1 {
+  margin: 0 auto 1.45svh;
+  width: fit-content;
+  position: relative;
+  rotate: -4deg;
+  font: 400 clamp(48px,8.5svh,115px)/1 Brush, KaiTi, serif;
+  letter-spacing: .04em;
+}
+.collection sup {
+  position: absolute; right: -1.65em; top: 15%; rotate: 7deg;
+  border-radius: 15%; padding: .18em .13em; background: #c53826;
+  outline: 1px solid #ffdfb2; outline-offset: -2px;
+  font-size: .28em; letter-spacing: 0;
+}
+.collection header div {
+  color: var(--gold); font-size: clamp(12px,1.52svh,19px);
+  text-transform: uppercase; letter-spacing: .55em; padding-left: .55em;
+  display: flex; align-items: center; justify-content: center; gap: 1.1em;
+}
+.collection header div::before, .collection header div::after {
+  content: ''; height: 1px; width: 4em; background: linear-gradient(90deg,transparent,currentColor);
+}
+.collection header div::after { transform: rotate(180deg); margin-left: -.55em }
+.collection nav { display: grid; grid-template-columns: repeat(4,1fr); gap: clamp(5px,1vw,24px) }
+.collection a { color: inherit; text-decoration: none }
+.collection nav a {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  align-items: center; padding: 0 .2em max(4.8svh,24px); min-height: 270px;
+  border-radius: 4px; box-shadow: 0 8px 32px #0003;
+  text-shadow: 0 2px 14px #000a;
+}
+.collection a:nth-child(1) { --art:url('films/matsuri/frames/f_0241.webp'); --x:50%; --accent:#ffcc88 }
+.collection a:nth-child(2) { --art:url('films/snowtrain/frames/f_0321.webp'); --x:50%; --accent:#a1ecff }
+.collection a:nth-child(3) { --art:url('films/seaside/frames/f_0081.webp'); --x:58%; --accent:#acffe6 }
+.collection a:nth-child(4) { --art:url('films/neon/frames/f_0081.webp'); --x:50%; --accent:#ffb2db }
+.collection nav a::before, .collection nav a::after {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+}
+.collection nav a::before {
+  background: var(--art) var(--x) center/cover;
+  transition: transform 1.15s var(--ease);
+}
+.collection nav a::after {
+  background: linear-gradient(#04091970, transparent 23%, transparent 57%, #050b1c66 76%, #05091aef);
+  box-shadow: inset 0 0 0 1px #ffffff26;
+}
+.collection nav span {
+  position: absolute; top: 5%; left: 9%; display: flex; align-items: center; gap: 12px;
+  font: italic 21px Georgia,serif; letter-spacing: .05em;
+}
+.collection nav span::after { content:''; width: 34px; height: 1px; background: currentColor; opacity: .8 }
+.collection strong { font: 400 clamp(23px,2.6vw,62px)/1.35 Brush,KaiTi,serif; letter-spacing: .05em }
+.collection small { font: 500 clamp(9px,.7vw,15px)/1.5 Arial,sans-serif; text-transform: uppercase; letter-spacing:.21em; margin-top: 9px }
+.collection :is(strong,small) { transition: transform .5s var(--ease), color .35s }
+.collection a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px }
+.collection nav a:is(:hover,:focus-visible)::before { transform: scale(1.07) }
+.collection nav a:is(:hover,:focus-visible) :is(strong,small) { transform: translateY(-7px); color: var(--accent) }
+.collection footer { display:flex; justify-content:space-between; align-items:center; padding:3.5svh 0; color:#c8c9d3; font:12px/1.4 Arial,sans-serif; letter-spacing:.17em }
+.collection footer a:hover { color:var(--gold) }
+@media (max-width:900px), (max-aspect-ratio:1/1) {
+  .collection nav { grid-template-columns:repeat(2,1fr); gap:10px }
+  .collection nav a { min-height:180px; padding-bottom: 2.5svh }
+  .collection nav span { font-size: 16px }
+  .collection strong { font-size:clamp(21px,5.4vw,42px) }
+  .collection small { font-size:clamp(8px,1.8vw,12px); letter-spacing:.1em; margin-top:5px }
+  .collection header { padding:3.5svh 0 }
+  .collection h1 { font-size:clamp(43px,6.5svh,84px) }
+  .collection footer { font-size:11px; padding: 2.6svh 0 }
+}
+@media (prefers-reduced-motion: reduce) {
+  .collection nav a::before, .collection :is(strong,small) { transition:none; transform:none!important }
+}
