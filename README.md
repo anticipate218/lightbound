@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://anticipate218.github.io/lightbound/"><b>▶ &nbsp; Enter the collection · 进入放映厅</b></a>
+  &nbsp;　·　&nbsp; <a href="#framebook-edition--逐帧放映版"><b>Framebook PPTX · 逐帧放映版</b></a>
   &nbsp;　·　&nbsp; <a href="#controls">Controls</a>
   &nbsp;　·　&nbsp; <a href="#local-screening">Run locally</a>
 </p>
@@ -39,6 +40,15 @@
 </table>
 
 **Try this:** open *Summer Festival*, jump to the fourth marker, then press <kbd>H</kbd>. Hold still for a moment. The timeline stops, but the sparks keep falling. Scroll backwards to bring the first burst back into the sky.
+
+## Framebook edition · 逐帧放映版
+
+<a href="https://github.com/anticipate218/lightbound/releases/tag/framebook-v1.0"><img src="docs/previews/framebook.jpg" width="100%" alt="Lightbound Framebook Edition — six slides from the 1,287-slide PowerPoint deck"></a>
+
+All four shorts assembled into a single **1,287-slide** PowerPoint flipbook (**1920 × 1080**, ~406 MB): cover, interactive 4-poster index, all **1,284 individual frames** with rendered weather layers and chapter typography, and a closing colophon.
+
+- **Download:** [Lightbound-Framebook.pptx (`framebook-v1.0`)](https://github.com/anticipate218/lightbound/releases/download/framebook-v1.0/Lightbound-Framebook.pptx) · [Release page](https://github.com/anticipate218/lightbound/releases/tag/framebook-v1.0)
+- **How to view:** press <kbd>F5</kbd> for fullscreen slideshow. Click any of the four posters on slide 2 to jump to that short, or click the top-left `映 LIGHTBOUND` badge on any frame to return to the index. Use <kbd>←</kbd> <kbd>→</kbd> or the scroll wheel to step frame by frame. Each frame slide carries a 62 ms cut transition for continuous playback (actual auto-advance cadence varies by presentation viewer).
 
 ## Controls
 
